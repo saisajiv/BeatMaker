@@ -18,4 +18,4 @@ A drum machine you can play in your browser. Tap the pads, build a beat on the 1
 
 Open https://saisajiv.github.io/BeatMaker/ — a Hip Hop beat is already loaded. Press play, then tap squares in the sequencer to make your own beat.
 
-Built by Muse, for Sai.
+
